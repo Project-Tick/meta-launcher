@@ -1,6 +1,8 @@
 {
     "+jvmArgs": [
-        "-XX:StackShadowPages=32"
+        "-XX:StackShadowPages=32",
+        "-XX:+UnlockDiagnosticVMOptions",
+        "-XX:-UseBASE64Intrinsics"
     ],
     "+traits": [
         "XR:Initial",
@@ -10,10 +12,10 @@
     ],
     "assetIndex": {
         "id": "35",
-        "sha1": "c3492012daf14ca6cefb37e1753a4b87d03835a6",
+        "sha1": "0ea62659d652ecc95b0de5f7fa4df6392fe2a259",
         "size": 606444,
-        "totalSize": 479706875,
-        "url": "https://piston-meta.mojang.com/v1/packages/c3492012daf14ca6cefb37e1753a4b87d03835a6/35.json"
+        "totalSize": 479792611,
+        "url": "https://piston-meta.mojang.com/v1/packages/0ea62659d652ecc95b0de5f7fa4df6392fe2a259/35.json"
     },
     "compatibleJavaMajors": [
         25

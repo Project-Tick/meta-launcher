@@ -19,6 +19,60 @@
                 }
             ],
             "recommended": false,
+            "releaseTime": "2026-12-13T20:03:31.889730+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "843b7ba875fb1a4c438e45332c123157d251687f0e42c4bb7f78dc9c800442cb",
+            "type": "beta",
+            "version": "26.4.0.31-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                }
+            ],
+            "recommended": false,
+            "releaseTime": "2026-12-13T18:49:21.462740+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "1ddc6ac498cf132bee4f69be467988e9fac8dec3e9a097dd7875cf51243cc3a9",
+            "type": "beta",
+            "version": "26.4.0.30-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                }
+            ],
+            "recommended": false,
             "releaseTime": "2026-12-13T16:08:45.676054+00:00",
             "requires": [
                 {

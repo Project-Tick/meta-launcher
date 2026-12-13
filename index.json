@@ -18,12 +18,12 @@
         },
         {
             "name": "LiteLoader",
-            "sha256": "a3a423b3e1931aaaf625be9ad478ace49d5f1a4a8ff6214bc35a8fbfd490ba57",
+            "sha256": "c9c2f1c70ad3744f667fdf0c75cebc627b08b1258fd1d4c66d24877a43646307",
             "uid": "com.mumfrey.liteloader"
         },
         {
             "name": "ModLoaderMP",
-            "sha256": "2930be71202ed9fc4543b9c0ea2f42d44588d552c75fb21974ce9d26c9725587",
+            "sha256": "acd7f5d23a3a50992a693bbb3240b44a179589a6f92b58ef2a285e097696d6c9",
             "uid": "modloadermp"
         },
         {
@@ -38,12 +38,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "137b82209a985e631e2be2e9e0e403b539ba451a2c1514abc38a4fed3b79ff35",
+            "sha256": "299ff9dcd6b9f9b50a6f9392efb293a371349cdfe8c0f0314dc30c751cf68f77",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "94003413c28af752a8a182f86db9c2455244b66c7d08d1d6daa1e3dd3586c422",
+            "sha256": "c189dbea3f9f80eb1810afb0e745567f80b65ad33ee889f678772566003b675e",
             "uid": "net.minecraft"
         },
         {
@@ -63,12 +63,12 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "deca0fbec016b5d6973b7f993e3cc39696e3c50c7c05c3ce0f4db9cf9490fdd5",
+            "sha256": "cfe773540e12b00f5870c41ff51b790e02820762848bce78af8fe9532cb8dda4",
             "uid": "net.neoforged"
         },
         {
             "name": "OptiFine",
-            "sha256": "aadde7bc7ff89cc0146d4eda30c9fe66f6ea3c74619af0559a847fa544495567",
+            "sha256": "b7c940fb84989886d5a17949c9c54049016f19acae390f6ffcae77e261654cad",
             "uid": "net.optifine"
         },
         {
@@ -83,12 +83,12 @@
         },
         {
             "name": "LWJGL 2",
-            "sha256": "8fe1451655a76be2e184cd2ccfc2037eb8118908ea34bff9540b7f8c2860f80a",
+            "sha256": "331ad14af8d43ae5e494b8916f834e586a0f592d7b2936a0fac8185593365ff4",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "7af9db76e1a3bc9c9e6b90ac44b55807bff116f617ee6f4e4d0e7b93ce5779ce",
+            "sha256": "d8a4a215648f8ef4c210b6bcf8ddf81ba0351cf563b39957a9ce5c032017e965",
             "uid": "org.lwjgl3"
         },
         {
@@ -103,7 +103,7 @@
         },
         {
             "name": "Risugami ModLoader",
-            "sha256": "f742c5a64680d3aa084460d4aae0380434abf762a181271946656fabe1325c45",
+            "sha256": "2dd75cf603cacb4ab2054b9eae40a8fa181860a1ddbc64b3e182675ba73fdb62",
             "uid": "risugami.modloader"
         },
         {

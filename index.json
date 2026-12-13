@@ -18,42 +18,42 @@
         },
         {
             "name": "LiteLoader",
-            "sha256": "08d3f0e3e447d16d0ab25fcd483674de41a74b117d49d27e5f14fdeea25c8811",
+            "sha256": "a3a423b3e1931aaaf625be9ad478ace49d5f1a4a8ff6214bc35a8fbfd490ba57",
             "uid": "com.mumfrey.liteloader"
         },
         {
             "name": "ModLoaderMP",
-            "sha256": "acd7f5d23a3a50992a693bbb3240b44a179589a6f92b58ef2a285e097696d6c9",
+            "sha256": "2930be71202ed9fc4543b9c0ea2f42d44588d552c75fb21974ce9d26c9725587",
             "uid": "modloadermp"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "c3b4b01b914f033c90d0838ae067b422f0cceb4312e418348dfdace7c00375d9",
+            "sha256": "73fdacd3125c11b0dde37517feaeec4cfee2ce728769eaba8653d7e2e17129d7",
             "uid": "net.adoptium.java"
         },
         {
             "name": "Fabric Loader",
-            "sha256": "b89bcdfee262e17b554d1e16b4776e1b06ef5a9131e8003bb0cf24a1f535fdad",
+            "sha256": "b9e1af28d1575d6fa954a86648cf385ad40f5df0e0a1d2ec3eb74cfe8beb11f8",
             "uid": "net.fabricmc.fabric-loader"
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "c9fef341d62421390e065b916f808670545312c2ea56921d03abc6dcbd85c6bd",
+            "sha256": "137b82209a985e631e2be2e9e0e403b539ba451a2c1514abc38a4fed3b79ff35",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "82c936dc3c8eede1bb5dae356ad42a8c9bdfd33b6bcc70f557baf53a5e9af5ed",
+            "sha256": "94003413c28af752a8a182f86db9c2455244b66c7d08d1d6daa1e3dd3586c422",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "f33fe8706df729ebe4b19a30c5f50d35d2cd26ba5a70f8589da84b3c2c6a61c7",
+            "sha256": "f3bf15dd1ced5e67822c61a5ebfa64ed49b1fa92a5c8a33eac7a7bdf8a15013a",
             "uid": "net.minecraft.java"
         },
         {
             "name": "Forge",
-            "sha256": "b1133d909d4249882e5aaf73642690540999f1039b438dd6f0ac1ee192b17ae6",
+            "sha256": "cd1cd517dbb24ecd54f2ea48d10b29b0798d6311225faadca4910f8fcbdd61c7",
             "uid": "net.minecraftforge"
         },
         {
@@ -63,12 +63,12 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "8d692b5c3a6497814713f56239ecaee9999c8d4d5a17d1119a92f74d6c54203f",
+            "sha256": "deca0fbec016b5d6973b7f993e3cc39696e3c50c7c05c3ce0f4db9cf9490fdd5",
             "uid": "net.neoforged"
         },
         {
             "name": "OptiFine",
-            "sha256": "0ed7631a53c9f6959ef6a979be0e2bf3806d348a5b5debc0ea5ba91da480ca29",
+            "sha256": "aadde7bc7ff89cc0146d4eda30c9fe66f6ea3c74619af0559a847fa544495567",
             "uid": "net.optifine"
         },
         {
@@ -83,17 +83,17 @@
         },
         {
             "name": "LWJGL 2",
-            "sha256": "331ad14af8d43ae5e494b8916f834e586a0f592d7b2936a0fac8185593365ff4",
+            "sha256": "8fe1451655a76be2e184cd2ccfc2037eb8118908ea34bff9540b7f8c2860f80a",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "112368c6d7b5382f45653169c9b9673ac81f1b30f767cbd385f49d6ff14f09f5",
+            "sha256": "7af9db76e1a3bc9c9e6b90ac44b55807bff116f617ee6f4e4d0e7b93ce5779ce",
             "uid": "org.lwjgl3"
         },
         {
             "name": "Quilt Loader",
-            "sha256": "22c8698cdf5f5eb4e886603bc9c06c82d445eea90dfa25f8e14d66935a832a87",
+            "sha256": "da7836d3133120c078987c5503213fe5379a9a68c5ed96b329f4ec9414621560",
             "uid": "org.quiltmc.quilt-loader"
         },
         {
@@ -103,7 +103,7 @@
         },
         {
             "name": "Risugami ModLoader",
-            "sha256": "2dd75cf603cacb4ab2054b9eae40a8fa181860a1ddbc64b3e182675ba73fdb62",
+            "sha256": "f742c5a64680d3aa084460d4aae0380434abf762a181271946656fabe1325c45",
             "uid": "risugami.modloader"
         },
         {

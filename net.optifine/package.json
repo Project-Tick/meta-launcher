@@ -4,9 +4,9 @@
     "name": "OptiFine",
     "projectUrl": "https://optifine.net",
     "recommended": [
+        "26.3_HD_U_K3",
         "1.21.11_HD_U_J9",
-        "1.21.11_HD_U_J8",
-        "1.21.4_HD_U_J3"
+        "1.21.11_HD_U_J8"
     ],
     "uid": "net.optifine"
 }

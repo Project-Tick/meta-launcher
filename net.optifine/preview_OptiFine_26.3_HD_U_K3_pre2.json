@@ -1,0 +1,26 @@
+{
+    "formatVersion": 1,
+    "jarMods": [
+        {
+            "downloads": {
+                "artifact": {
+                    "sha256": "24a8d6047585b46f0d612ad52515b702e8136fe3592bfc081e462512d8016926",
+                    "size": 7972316,
+                    "url": "https://optifine.net/download?f=preview_OptiFine_26.3_HD_U_K3_pre2.jar"
+                }
+            }
+        }
+    ],
+    "name": "OptiFine HD U K3 pre2",
+    "order": 10,
+    "releaseTime": "2026-11-30T00:00:00+00:00",
+    "requires": [
+        {
+            "equals": "26.3",
+            "uid": "net.minecraft"
+        }
+    ],
+    "type": "snapshot",
+    "uid": "net.optifine",
+    "version": "preview_OptiFine_26.3_HD_U_K3_pre2"
+}

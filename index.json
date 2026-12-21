@@ -23,7 +23,7 @@
         },
         {
             "name": "ModLoaderMP",
-            "sha256": "f57810dcd4057bb48f4ce57545a9c7799bb95cb5a07fbda638805c932eb69639",
+            "sha256": "c59cfaa6b9c94a67638e5b06118d45301dc3887fb0a5fa145a0ed2758768cd11",
             "uid": "modloadermp"
         },
         {
@@ -38,12 +38,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "ebc1da986268f64a1f2c3b1931cf285fce8e21262654612c74d703df0d2299c2",
+            "sha256": "c63f45be04ecd5d8ec1939171cfcf684bf4b0cc8ba1a23c10976e78af911340d",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "239681b608a36d23e24155eec4004fd6fcfd4c81d0f3353183f1aaa390b05564",
+            "sha256": "3246a8af1ab2b37f4eb342d05f796b2630ff13dd941bd48eda7ac3b68fb4456d",
             "uid": "net.minecraft"
         },
         {
@@ -68,7 +68,7 @@
         },
         {
             "name": "OptiFine",
-            "sha256": "be49f3c0c312f3a5abe8c3dd3a085f5c24827825ba1fe02b383500b4d1f6932f",
+            "sha256": "07c8f49030d5b15bd5d91059b8953edd53013b35da3e8a878d16875384eb1279",
             "uid": "net.optifine"
         },
         {
@@ -83,12 +83,12 @@
         },
         {
             "name": "LWJGL 2",
-            "sha256": "0b1fc94af713ceb4864942512e6550ab45aaeb9def78a58de0fdeade3d1f1dd9",
+            "sha256": "39f106b10ce457d4924545b3f340210c7e0a2884c2f85e2fe9dec1d8c3543d52",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "c10c6193123093b76ea0695ecfa0f016fe396c54b21d2b11492f159e1954e055",
+            "sha256": "f975292da0fe44fef3ded4c804bf18dd2b5e1ec15a3f66ee4f4e5c3f594720ac",
             "uid": "org.lwjgl3"
         },
         {
@@ -103,7 +103,7 @@
         },
         {
             "name": "Risugami ModLoader",
-            "sha256": "cd006b8cac6d284abc5ef4fc8f3d0032faef0d02e8998e29cfc61432e0d8b935",
+            "sha256": "114f6ebe1f40bcf5d90ae46ca0a911686bc60ad8795f4d6b6749e4a6cbe57fa9",
             "uid": "risugami.modloader"
         },
         {

@@ -15,6 +15,29 @@
                     "uid": "org.quiltmc.quilt-loader"
                 }
             ],
+            "recommended": false,
+            "releaseTime": "2026-12-24T02:16:43+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "d4e9f2072d05cd5f5ad26e21d021e1bd780ce70422db6feb6af3b242d3d5f520",
+            "version": "68.0.2"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.neoforged"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                }
+            ],
             "recommended": true,
             "releaseTime": "2026-12-19T04:33:23+00:00",
             "requires": [
